@@ -1,6 +1,6 @@
 aiohttp==3.13.3
 gpt_researcher==0.13.3
-langchain_openai==0.3.18
+langchain_openai==1.1.14
 pandas==2.2.3
 pydantic==2.11.5
 python-dotenv==1.1.0
